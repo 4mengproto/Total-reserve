@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>포엠이엔지 통합 예약 시스템</title>
+    
+    <!-- 아이콘 및 웹 앱 매니페스트 추가 -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="icon-192x192.png">
+    <link rel="manifest" href="manifest.json">
+
+    <style>
+        :root {
+            --primary-color: #0056b3;
+            --bg-color: #f4f7f6;
+            --border-color: #ddd;
+        }
+        body {
+            font-family: 'Malgun Gothic', sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            background-color: #fff;
+            width: 100%;
+            max-width: 600px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 600;
+        }
+        
+        .content-area {
+            padding: 30px 20px;
+            background-color: #f8fcfd;
+        }
+
+        /* 버튼 그룹 공통 레이아웃 */
+        .button-group, .extra-button-group {
+            display: flex;
+            gap: 15px;
+            width: 100%;
+        }
+        
+        .button-group {
+            margin-bottom: 15px;
+        }
+
+        .extra-button-group {
+            margin-top: 15px; /* 배차 신청 버튼과 동일한 간격 적용 */
+        }
+        
+        /* 공통 버튼 스타일 */
+        .large-btn {
+            flex: 1;
+            display: block;
+            padding: 30px 10px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #444;
+            background-color: #fff;
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            text-decoration: none; 
+            transition: all 0.2s ease-in-out;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            text-align: center;
+            box-sizing: border-box;
+        }
+        .large-btn .icon {
+            font-size: 40px;
+            display: block;
+            margin-bottom: 15px;
+        }
+        .large-btn:hover {
+            border-color: var(--primary-color);
+            color: var(--primary-color);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 86, 179, 0.15);
+        }
+
+        /* 하단 가로형 버튼 스타일 (배차 신청) */
+        .large-btn.full-width {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            gap: 15px;
+        }
+        .large-btn.full-width .icon {
+            display: inline;
+            margin-bottom: 0;
+            font-size: 32px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 메인 예약 시스템 컨테이너 -->
+<div class="container">
+    <div class="header">
+        <h1>포엠이엔지 예약 시스템</h1>
+    </div>
+    
+    <div class="content-area">
+        <!-- 첫 번째 줄: 회의실 / 법인차량 -->
+        <div class="button-group">
+            <a href="https://zihard86-creator.github.io/reserve-meetingroom/" class="large-btn">
+                <span class="icon">🏢</span>
+                회의실 예약
+            </a>
+            
+            <a href="https://zihard86-creator.github.io/reserve-car/" class="large-btn">
+                <span class="icon">🚙</span>
+                법인차량 예약
+            </a>
+        </div>
+
+        <!-- 두 번째 줄: 배차 신청 -->
+        <a href="https://zihard86-creator.github.io/rent/" class="large-btn full-width">
+            <span class="icon">🚚</span>
+            배차 신청
+        </a>
+
+        <!-- 세 번째 줄: 아이디어 제안 / 신문고 (같은 배경 영역 안으로 포함) -->
+        <div class="extra-button-group">
+            <a href="https://zihard86-creator.github.io/Idea-Proposal/" class="large-btn">
+                <span class="icon">💡</span>
+                아이디어 제안
+            </a>
+            <a href="https://zihard86-creator.github.io/sinmungo/" class="large-btn">
+                <span class="icon">📢</span>
+                신문고
+            </a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
